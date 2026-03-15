@@ -1,0 +1,17 @@
+[
+    {
+        "voter_id": 1,
+        "candidate_id": 1,
+        "timestamp": 1773525515
+    },
+    {
+        "voter_id": 2,
+        "candidate_id": 3,
+        "timestamp": 1773545348
+    },
+    {
+        "voter_id": 3,
+        "candidate_id": 2,
+        "timestamp": 1773580382
+    }
+]

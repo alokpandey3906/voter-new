@@ -1,0 +1,20 @@
+[
+    {
+        "id": 1,
+        "name": "Aisha Patel",
+        "party": "Unity Alliance",
+        "description": "Champions education reform, clean energy, and inclusive growth."
+    },
+    {
+        "id": 2,
+        "name": "Rohan Mehta",
+        "party": "Progress Front",
+        "description": "Focused on technology-driven jobs, public safety, and infrastructure."
+    },
+    {
+        "id": 3,
+        "name": "Sneha Rao",
+        "party": "People First",
+        "description": "Committed to healthcare access, housing affordability, and rural development."
+    }
+]

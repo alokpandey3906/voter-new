@@ -1,0 +1,20 @@
+[
+    {
+        "id": 1,
+        "name": "Alok Pandey",
+        "email": "alokpandey8192@gmail.com",
+        "password_hash": "$2y$12$NEmV2NxIiJ4oRUyLRQihrOtPwgS9OwqDtOTkZn9nbZ928TMy\/0Vuq"
+    },
+    {
+        "id": 2,
+        "name": "aryan",
+        "email": "alokpandey@gmail.com",
+        "password_hash": "$2y$12$LxFwujBFuM7JrS0qpNmfSOFX4I1CRiT1wCpBNBFJlVdR.foRyzEca"
+    },
+    {
+        "id": 3,
+        "name": "Alok Pandey",
+        "email": "alokpande44442@gmail.com",
+        "password_hash": "$2y$12$YQ8pd0SsGgRnnwpXXAfP4u36BVF3WuDKNpxaGJeoN8dacUc8ora12"
+    }
+]
